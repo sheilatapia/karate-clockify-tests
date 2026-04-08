@@ -1,0 +1,22 @@
+{
+    "create": {
+        "billable": true,
+        "description": "QA Automation - Karate DSL - API Clockify",
+        "start": "PLACEHOLDER_START",
+        "end": "PLACEHOLDER_END",
+        "customAttributes": [
+            { "name": "environment", "namespace": "qa", "value": "CERT" },
+            { "name": "tool", "namespace": "qa", "value": "KarateDSL" }
+        ]
+    },
+    "update": {
+        "billable": true,
+        "description": "UPDATE QA Automation - Karate DSL - API Clockify",
+        "start": "PLACEHOLDER_START",
+        "end": "PLACEHOLDER_END",
+        "customAttributes": [
+            { "name": "environment", "namespace": "qa", "value": "CERT" },
+            { "name": "tool", "namespace": "qa", "value": "KarateDSL" }
+        ]
+    }
+}
