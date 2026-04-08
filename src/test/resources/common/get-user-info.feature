@@ -8,7 +8,7 @@ Feature: Obtener información del usuario autenticado
         And match response.id == '#notnull'
         And match response.activeWorkspace == '#notnull'
 
-        * def userId      = response.id
+        * def userId = response.id
         * def workspaceId = response.activeWorkspace
         * karate.log('userId obtenido:', userId)
         * karate.log('workspaceId obtenido:', workspaceId)
